@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-17T06:25:00Z",
+  "cards": [
+    ["postpone", "postpone", "v", 3, "hoãn lại", "≈ delay, push back", "The meeting was postponed to Friday."],
+    ["reimburse", "reimburse", "v", 7, "hoàn trả chi phí", "reimburse sb for sth · reimbursement", "We will reimburse your travel costs."],
+    ["invoice", "invoice", "v", 7, "hóa đơn đòi tiền", "receipt: biên lai đã trả tiền", "Please send the invoice by Friday."],
+    ["itinerary", "itinerary", "v", 4, "lịch trình chuyến đi", "Hay gặp ở Part 4: thông báo chuyến đi", "Here is your itinerary for the trip."],
+    ["deadline", "deadline", "v", 5, "hạn chót", "meet the deadline: kịp hạn", "We must meet the deadline."],
+    ["mandatory", "mandatory", "v", 5, "bắt buộc", "≈ required, compulsory", "Safety training is mandatory."],
+    ["comply", "comply with", "v", 5, "tuân thủ", "danh từ: compliance", "All staff must comply with the rules."],
+    ["venue", "venue", "v", 4, "địa điểm tổ chức", "Hay đi với conference, event", "The venue for the event has changed."],
+    ["renovate", "renovate", "v", 1, "cải tạo, sửa sang", "Part 1: is being renovated (đang sửa)", "The lobby is being renovated."],
+    ["expire", "expire", "v", 7, "hết hạn", "expiration date: ngày hết hạn", "Your membership expires in June."],
+    ["inquiry", "inquiry", "v", 7, "câu hỏi, yêu cầu thông tin", "≈ question, request · inquire", "Thanks for your inquiry about our rates."],
+    ["refund", "refund", "v", 3, "hoàn tiền", "full refund: hoàn toàn bộ tiền", "You can get a full refund in 30 days."],
+    ["applicant", "applicant", "v", 5, "người nộp đơn", "apply → applicant → application", "Each applicant must submit a resume."],
+    ["eligible", "eligible for", "v", 5, "đủ điều kiện", "be eligible for + N / to + V", "Full-time staff are eligible for a bonus."],
+    ["behalf", "on behalf of", "v", 4, "thay mặt cho", "Hay gặp ở câu mở đầu Part 4", "I'm calling on behalf of Ms. Tran."],
+    ["stock", "out of stock", "v", 3, "hết hàng", "≈ sold out, unavailable", "That model is out of stock now."],
+    ["byuntil", "by / until", "g", 5, "by: trước hạn · until: kéo dài", "submit by Monday · wait until Monday", "Submit the form by Monday."],
+    ["despite", "despite / although", "g", 5, "despite + N · although + S V", "despite the rain · although it rained", "Despite the delay, the event went well."],
+    ["inged", "-ing / -ed", "g", 5, "-ing: gây ra · -ed: cảm thấy", "an exciting offer · we were excited", "The results were surprising."],
+    ["theof", "the ___ of", "g", 5, "chỗ trống cần danh từ", "the expansion of the plant", "The expansion of the plant starts soon."],
+    ["sothat", "so that / to V", "g", 5, "so that + S V · to + V", "≈ in order to + V", "Arrive early so that you get a seat."],
+    ["during", "during / while", "g", 5, "during + N · while + S V", "during the talk · while we talked", "Silence your phone during the talk."],
+    ["indirect", "Trả lời gián tiếp", "t", 2, "có thể là đáp án đúng", "When is it due? → Let me check. (đúng)", "Q: Where's the report? A: Ask Mr. Lee."],
+    ["repeat", "Bẫy lặp từ", "t", 2, "đáp án lặp từ thường sai", "Nghe copier → đáp án có copies: dễ sai", "Q: Is the copier fixed? A: Two copies."],
+    ["paraphrase", "Paraphrase", "t", 3, "đáp án nói lại bằng từ khác", "buy → purchase · hire → recruit", "delay the trip = postpone the trip"]
+  ]
+}
